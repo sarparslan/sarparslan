@@ -1,7 +1,10 @@
-<p align="left">
-  <img src="./assets/sarp-c-v3.svg" alt="sarp.c: Sarp Arslan, embedded software engineer. ~2 years of production EV software: 10+ e-buses incl. Europe's first fully electric coach conversion, CAN/J1939 with a 500+ signal DBC, AC/DC charging up to 150 kW. Production: C on MRS gateways, IEC 61131-3 ST on TTC ECUs. Projects: STM32 + FreeRTOS, C++ on Embedded Linux." width="100%" />
-</p>
+### Hi, I'm Sarp 👋
 
-<p align="left">
-  <img src="./assets/stack.svg" alt="Tech stack pinout — Languages: C, C++, IEC 61131-3 ST, Python · CAN &amp; communication: CAN, J1939, LIN, DBC, SocketCAN, MQTT, UART/SPI/I2C · Targets &amp; runtime: TTC ECUs &amp; MRS gateways, CODESYS, Embedded Linux, STM32, FreeRTOS, bare metal · Test &amp; safety: CANalyzer, PCAN-View, HIL testing, oscilloscope, ISO 26262 principles" width="100%" />
-</p>
+Embedded software engineer focused on electric vehicles: real-time vehicle control, charging and functional safety.
+
+- Worked on 10+ diesel-to-electric bus and coach conversions across Europe, including Europe's first fully electric coach
+- CAN/J1939, DBC architectures, BMS, motor controller and charger integration
+- C, C++, IEC 61131-3 Structured Text, Python
+- STM32, FreeRTOS, Embedded Linux, CODESYS
+
+📫 sarparslan03@gmail.com · [LinkedIn](https://linkedin.com/in/sarp-arslan-2897971bb)
